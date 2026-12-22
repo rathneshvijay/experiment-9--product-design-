@@ -1,50 +1,48 @@
 # experiment-9--product-design-
-## Aim :
+## AIM :  
 
-To design the given electrical product in 3D environment.
+TO DESIGN THE GIVEN ELECTRICAL PRODUCT IN 3D ENVIRONMENT 
 
-## Cirucit diagram :
+## CIRCUIT DIAGRAM 
 
-<img width="833" height="591" alt="Screenshot 2026-12-19 110528" src="https://github.com/user-attachments/assets/c5e331ce-3717-488f-a9e5-b49ee7600d47" />
+<img width="917" height="552" alt="Screenshot 2026-12-19 105214" src="https://github.com/user-attachments/assets/ddfa6f1f-04c3-4dd0-a6b3-b0a6d58c9438" />
 
-## Procedure:
+## PROCEDURE 
 
-1. Open CATIA 3DEXPERIENCE and select the Electrical 3D Part Design application.
+1. Open CATIA 3DEXPERIENCE and select the Electrical 3D Design or suitable Assembly Design application.
 
-2. Create a new electrical harness assembly.
+2. Create a new assembly to design the electrical wiring harness.
 
-3. Insert the Equipment component (DS_Equip_40) into the assembly and fix it in the required position.
+3. Insert the required connector components into the assembly.
 
-4. Insert four Connector components (DS_SIC_145_20pin) and position them according to the given assembly drawing.
+4. Place two Connector 1 components, two Connector 2 components, one Connector 3 component and one Connector 4 component according to the given diagram.
 
-5. Insert two Connector components (DS_SIC_130-1) and place them at the required locations.
+5. Insert two Support components at the specified positions along the main wiring route.
 
-6. Insert one Support component (DS_Support_500_D25) and position it along the wiring route.
+6. Create the main horizontal wiring route connecting the harness components.
 
-7. Insert one Connector component (DS_SIC_018-0546) at the end of the harness.
+7. Create a branch from the main route and connect it to the first Connector 1.
 
-8. Select the Electrical Branch Geometry command and create the main wiring route between the equipment and the connectors.
+8. Create an upward branch from the main route and connect it to Connector 3.
 
-9. Define the required branching paths to connect the individual connectors.
+9. Create another branch from the Connector 3 route and connect it to Connector 2.
 
-10. Use the Device and Branch tools to establish the electrical connections between the components.
+10. Connect Connector 4 at the right end of the main horizontal route.
 
-11. Select the Protection tab and apply protective covering to the required wiring harness sections.
+11. Create the lower branching route and connect the remaining Connector 1 and Connector 2 components.
 
-12. Use the Instantiated Protective Covering command to create the protective covering along the selected branch routes.
+12. Position both Support components along the main route as shown in the diagram.
 
-13. Adjust the covering position and length according to the wiring geometry.
+13. Check the connections, branch positions and alignment of all connectors.
 
-14. Check the connector positions, support placement, branch connections and protective covering.
-
-15. Verify the completed electrical harness assembly and save the design.
-
-    
-## Output:
-
-<img width="1600" height="899" alt="WhatsApp Image 2026-12-22 at 17 04 24 (1)" src="https://github.com/user-attachments/assets/d4741f8b-af9d-49d3-970e-d8a3d281a85e" />
+14. Save the completed electrical wiring harness assembly.
 
 
-## Result :
+## OUTPUT
 
-Thus, the Electrical Geometry with Instantiated Protective Covering was successfully created in CATIA 3DEXPERIENCE by assembling the equipment, connectors and support, creating the electrical branch geometry and applying protective covering to the wiring harness according to the given engineering drawing.
+<img width="1600" height="899" alt="WhatsApp Image 2026-12-22 at 17 04 23 (1)" src="https://github.com/user-attachments/assets/a98ff749-168e-45ca-8e87-ed322f19cbbd" />
+
+## RESULT 
+
+Thus, the Electrical Wiring Harness Assembly was successfully created in CATIA 3DEXPERIENCE by arranging six connectors and two supports and establishing the required branching connections according to the given diagram.
+
